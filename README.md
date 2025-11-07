@@ -70,6 +70,11 @@ RAVE is a sophisticated, voice-activated desktop assistant engineered with .NET 
 
 ## 🏁 Getting Started
 
+- To install the app run the following command in powershell
+  ```bash
+  winget install Scripter2104.Rave
+  ``` 
+
 ### Prerequisites
 
 -   [.NET 8 SDK](https://dotnet.microsoft.com/en-us/download)
